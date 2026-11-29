@@ -1,0 +1,8 @@
+python-telegram-bot
+openai
+python-dotenv
+chromadb
+youtube-transcript-api
+# Opsional, pasang hanya jika ada video tanpa subtitle:
+# yt-dlp
+# faster-whisper

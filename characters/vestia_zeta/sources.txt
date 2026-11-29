@@ -1,0 +1,10 @@
+# python tools/fetch_youtube.py vestia_zeta
+# python tools/build_knowledge.py vestia_zeta
+
+https://www.youtube.com/watch?v=FbTMYv7B0Ag
+https://www.youtube.com/watch?v=joJSTc97zsw
+https://www.youtube.com/watch?v=F7lHZ45YqT4
+https://www.youtube.com/watch?v=T-alNwyYY8w
+https://www.youtube.com/watch?v=oSNb-vndUTI
+https://www.youtube.com/watch?v=vhX0pKm0Xio
+https://www.youtube.com/watch?v=LS7ccVIIKdw
